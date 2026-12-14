@@ -1,0 +1,35 @@
+body{
+    background-color: #f0f8ff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    width: 600px;
+    height: 400px;
+    gap: 10px;
+}
+.card{
+    background-color: black;
+    flex: 1;
+    border-radius: 20px;
+    cursor: pointer;
+    filter: grayscale(70%);
+    transition: flex .7s cubic-bezier(.25,1,.5,1);
+    
+}
+.card:hover{
+    flex: 4;
+    filter: grayscale(0%);
+}
+.img1{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRPbo_tpna1O7j91j-PidH77n_eesm5BDXIfAWPqQRvw&s=10) center/cover;
+}
+.img2{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZYXRB0q5v38kzZ71tQog_UHnooT0Fz4GdqNDPnvCivw&s=10) center/cover;
+}
+.img3{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQqUwonHbL-9FFWZhd_TiTT6JL1HfoJOB7TLZzJhcuuw&s=10) center/cover;
+}
